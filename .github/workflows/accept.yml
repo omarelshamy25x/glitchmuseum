@@ -1,8 +1,7 @@
 name: Acceptance run of the report artifact example
 
 on:
-  push:
-    branches: [accept-test]
+  workflow_dispatch:
 
 permissions:
   contents: read

@@ -20,8 +20,6 @@ jobs:
           persist-credentials: false
       # Replace these two paths with your own: a test that prints the
       # observed fixture to stdout, and the contract it is checked against.
-      - name: Produce the observed fixture
-        run: cp test/observed-${{ matrix.case }}.json observed.json
       - name: Evaluate the contract
         id: regression
         env:
